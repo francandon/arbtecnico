@@ -2,44 +2,44 @@
 
 ## Posicionamiento
 
-**ARB Oficina Técnica es el estudio de Antonio Rodríguez Benítez, arquitecto técnico con más de 20 años de experiencia en construcción.** Su valor diferencial no es presentar una lista extensa de servicios, sino demostrar que conoce la obra desde dentro y puede conectar al cliente, al equipo proyectista y a la constructora.
+**ARB Oficina Técnica es el estudio de Antonio Rodríguez Benítez, arquitecto técnico con más de 20 años de experiencia en construcción.** La web presenta sus servicios, su trayectoria profesional y una selección de obras en las que ha intervenido.
 
 La frase central elegida es:
 
-> **Del proyecto a una obra bien ejecutada.**
+> **Dirección y control técnico de obra.**
 
-Resume de forma directa su función y evita atribuirle la autoría arquitectónica de proyectos que pertenecen a otros técnicos.
+Describe su actividad sin atribuirle la autoría arquitectónica de proyectos que pertenecen a otros técnicos.
 
 ## Estructura de la página
 
-1. **Presentación inmediata:** profesión, experiencia, ámbitos de trabajo y llamada a la acción.
+1. **Presentación:** profesión, experiencia, ámbitos de trabajo y contacto.
 2. **Servicios:** cuatro bloques comprensibles para un cliente no técnico.
 3. **Proyectos seleccionados:** cinco casos con suficiente diversidad y respaldo fotográfico.
 4. **Sobre Antonio:** evolución desde delineación y jefatura de obra hasta dirección de ejecución.
 5. **Forma de trabajo:** preparar, controlar y entregar.
-6. **Contacto:** WhatsApp, teléfono, email y ubicación, sin obligar al visitante a completar un formulario.
+6. **Contacto:** WhatsApp, teléfono, email y ubicación.
 
 ## Proyectos que aparecen en primera plana
 
 ### 1. Colegio Casa de la Virgen
 
-Es el proyecto principal porque acredita capacidad para gestionar una obra de mayor escala y complejidad. El currículum describe una ampliación y rehabilitación con cocina-comedor, salón de actos, aulas y pabellón polideportivo, presupuesto cercano a seis millones de euros y coordinación de equipos de hasta cincuenta personas.
+Es una ampliación y rehabilitación que incluye cocina-comedor, salón de actos, aulas y pabellón polideportivo. En esta obra Antonio desempeñó funciones de jefatura de obra.
 
 ### 2. El Cuartón · Parcela 25
 
-Es la mejor secuencia de obra nueva: las fotografías muestran cimentación, estructura, cerramientos, evolución de fachada y resultado final con piscina. Permite explicar seguimiento integral, no solo una imagen terminada.
+Las fotografías muestran cimentación, estructura, cerramientos, evolución de fachada y resultado final con piscina.
 
 ### 3. Isabel la Católica
 
-Introduce una tipología distinta. La secuencia antes-durante-después demuestra experiencia en rehabilitación y trabajo sobre edificios existentes.
+La secuencia fotográfica documenta el estado previo, los trabajos y el resultado de la rehabilitación.
 
 ### 4. El Cuartón · Parcela 55
 
-Aporta una imagen de alta calidad y acredita atención a interiores, carpinterías, espacios exteriores y acabados a medida.
+Documenta trabajos en interiores, carpinterías, espacios exteriores y acabados a medida.
 
 ### 5. Chalet El Faro
 
-Muestra una vivienda contemporánea con grandes huecos y elementos metálicos visibles, útil para comunicar precisión en encuentros, fachadas y remates.
+Muestra una vivienda con grandes huecos y elementos metálicos, con trabajos en encuentros, fachadas y remates.
 
 ## Material reservado para una ampliación futura
 

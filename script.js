@@ -5,12 +5,12 @@
     casa: {
       type: 'Equipamiento educativo · Palmones',
       title: 'Colegio Casa de la Virgen',
-      description: 'Ampliación y rehabilitación de un complejo educativo con cocina-comedor, salón de actos, aulas y pabellón polideportivo. Antonio asumió funciones de jefatura de obra, coordinando planificación, subcontratas, certificaciones, control económico y equipos de hasta 50 personas.',
+      description: 'Ampliación y rehabilitación de un centro educativo con cocina-comedor, salón de actos, aulas y pabellón polideportivo. Antonio desempeñó funciones de jefatura de obra relacionadas con la planificación, las subcontratas, las certificaciones y el control económico.',
       facts: [
         ['Intervención', 'Ampliación y rehabilitación'],
         ['Uso', 'Centro educativo'],
         ['Responsabilidad', 'Jefatura y control de obra'],
-        ['Escala', 'Presupuesto aproximado cercano a 6 M€']
+        ['Alcance', 'Aulas, cocina-comedor, salón de actos y pabellón']
       ],
       images: [
         ['assets/images/casa-01.webp', 'assets/images/casa-01-thumb.webp', 'Edificio del Colegio Casa de la Virgen en fase avanzada de ejecución'],
@@ -25,7 +25,7 @@
     cuarton25: {
       type: 'Vivienda unifamiliar · Obra nueva',
       title: 'El Cuartón · Parcela 25',
-      description: 'Vivienda contemporánea documentada desde las primeras fases estructurales hasta la terminación. El trabajo exigió coordinación entre estructura, cerramientos, grandes huecos, instalaciones, piscina y acabados.',
+      description: 'Seguimiento de una vivienda unifamiliar desde las primeras fases estructurales hasta la terminación. Los trabajos incluyeron estructura, cerramientos, instalaciones, piscina y acabados.',
       facts: [
         ['Intervención', 'Obra nueva residencial'],
         ['Tipología', 'Vivienda unifamiliar'],
@@ -44,12 +44,12 @@
     isabel: {
       type: 'Rehabilitación de edificio',
       title: 'Isabel la Católica',
-      description: 'Rehabilitación integral de un inmueble urbano con recuperación de fachada, huecos, balcones y elementos ornamentales. Una intervención que obligó a coordinar trabajos en altura y soluciones sobre una construcción existente.',
+      description: 'Rehabilitación de un inmueble urbano con trabajos en fachada, huecos, balcones y elementos ornamentales. La intervención incluyó la coordinación de trabajos en altura y sobre elementos existentes.',
       facts: [
-        ['Intervención', 'Rehabilitación integral'],
+        ['Intervención', 'Rehabilitación de edificio'],
         ['Tipología', 'Edificio urbano'],
         ['Trabajo', 'Fachada y elementos constructivos'],
-        ['Clave', 'Coordinación sobre edificio existente']
+        ['Coordinación', 'Trabajos sobre elementos existentes']
       ],
       images: [
         ['assets/images/isabel-01.webp', 'assets/images/isabel-01-thumb.webp', 'Fachada rehabilitada del edificio Isabel la Católica'],
@@ -59,14 +59,14 @@
       ]
     },
     cuarton55: {
-      type: 'Vivienda singular · Obra nueva',
+      type: 'Vivienda unifamiliar · Obra nueva',
       title: 'El Cuartón · Parcela 55',
-      description: 'Vivienda unifamiliar con una ejecución especialmente exigente en carpinterías, mobiliario a medida, cuartos húmedos y urbanización exterior. La coordinación de oficios y remates fue esencial para mantener la coherencia del conjunto.',
+      description: 'La ejecución incluyó carpinterías, mobiliario a medida, cuartos húmedos y urbanización exterior, con coordinación de los distintos oficios durante la fase de acabados.',
       facts: [
         ['Intervención', 'Obra nueva residencial'],
         ['Tipología', 'Vivienda unifamiliar'],
         ['Alcance', 'Interiores y espacios exteriores'],
-        ['Clave', 'Acabados singulares y coordinación']
+        ['Acabados', 'Carpinterías y mobiliario a medida']
       ],
       images: [
         ['assets/images/cuarton55-01.webp', 'assets/images/cuarton55-01-thumb.webp', 'Vista exterior de la vivienda terminada en El Cuartón, parcela 55'],
@@ -79,12 +79,12 @@
     faro: {
       type: 'Vivienda unifamiliar',
       title: 'Chalet El Faro',
-      description: 'Vivienda contemporánea de grandes paños acristalados y elementos metálicos a medida. El control se concentró en la ejecución de fachadas, estructura auxiliar, barandillas, encuentros y remates visibles.',
+      description: 'Vivienda con grandes paños acristalados y elementos metálicos a medida. El seguimiento comprendió fachadas, estructura auxiliar, barandillas, encuentros y remates visibles.',
       facts: [
         ['Intervención', 'Obra nueva residencial'],
         ['Tipología', 'Vivienda unifamiliar'],
         ['Elementos', 'Fachada, vidrio y estructura metálica'],
-        ['Clave', 'Precisión en encuentros y remates']
+        ['Seguimiento', 'Encuentros y remates visibles']
       ],
       images: [
         ['assets/images/faro-01.webp', 'assets/images/faro-01-thumb.webp', 'Vista frontal del Chalet El Faro terminado'],
