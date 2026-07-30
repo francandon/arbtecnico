@@ -34,6 +34,18 @@ button, input, textarea, select { font: inherit; }
 button { color: inherit; }
 ::selection { color: var(--navy-deep); background: var(--accent); }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
 .skip-link {
   position: fixed;
   z-index: 1000;
@@ -174,6 +186,7 @@ button { color: inherit; }
 .dialog-close:focus-visible,
 .gallery-control:focus-visible,
 .dialog-thumbnails button:focus-visible,
+.hero-carousel button:focus-visible,
 .menu-toggle:focus-visible,
 .site-nav a:focus-visible {
   outline: 3px solid rgba(168,121,108,.45);
@@ -286,7 +299,24 @@ button { color: inherit; }
   border: 1px solid var(--accent);
   content: "";
 }
-.hero-visual img {
+.hero-carousel-track,
+.hero-slide {
+  position: absolute;
+  inset: 0;
+}
+.hero-carousel-track { z-index: 1; }
+.hero-slide {
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .55s ease;
+}
+.hero-slide.is-active {
+  z-index: 1;
+  opacity: 1;
+  pointer-events: auto;
+}
+.hero-slide img {
   position: absolute;
   z-index: 1;
   inset: 0;
@@ -295,7 +325,7 @@ button { color: inherit; }
   object-fit: cover;
   box-shadow: var(--shadow);
 }
-.hero-visual figcaption {
+.hero-slide figcaption {
   position: absolute;
   z-index: 2;
   right: -22px;
@@ -307,14 +337,71 @@ button { color: inherit; }
   background: var(--navy);
   box-shadow: 0 15px 35px rgba(23,28,39,.2);
 }
-.hero-visual figcaption span {
+.hero-slide figcaption span {
   color: var(--accent);
   font-size: .68rem;
   font-weight: 750;
   letter-spacing: .12em;
   text-transform: uppercase;
 }
-.hero-visual figcaption strong { margin-top: 5px; font-size: .98rem; }
+.hero-slide figcaption strong { margin-top: 5px; font-size: .98rem; }
+.hero-carousel-controls {
+  position: absolute;
+  z-index: 4;
+  top: 18px;
+  left: 18px;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  padding: 7px;
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: 999px;
+  background: rgba(23,28,39,.82);
+  box-shadow: 0 8px 24px rgba(23,28,39,.18);
+  backdrop-filter: blur(8px);
+}
+.hero-carousel.is-ready .hero-carousel-controls { display: flex; }
+.hero-carousel-arrow,
+.hero-carousel-dot {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 0;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+}
+.hero-carousel-arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 1rem;
+  transition: background .2s ease;
+}
+.hero-carousel-toggle {
+  border-left: 1px solid rgba(255,255,255,.25);
+  border-radius: 0 50% 50% 0;
+  font-size: .72rem;
+}
+.hero-carousel-arrow:hover { background: rgba(255,255,255,.14); }
+.hero-carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.hero-carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.42);
+  transition: width .2s ease, border-radius .2s ease, background .2s ease;
+}
+.hero-carousel-dot.is-active {
+  width: 22px;
+  border-radius: 999px;
+  background: var(--accent);
+}
 
 .intro-strip { color: #fff; background: var(--navy); }
 .intro-strip-grid {
@@ -773,7 +860,7 @@ button { color: inherit; }
   .hero-copy { max-width: 700px; }
   .hero h1 { font-size: clamp(3.2rem, 12vw, 5.4rem); }
   .hero-visual { min-height: 590px; }
-  .hero-visual figcaption { right: 14px; }
+  .hero-slide figcaption { right: 14px; }
   .intro-strip-grid { grid-template-columns: 1fr; gap: 8px; }
   .intro-strip p:last-child { text-align: left; }
   .section-heading-split { grid-template-columns: 1fr; gap: 22px; }
@@ -811,7 +898,8 @@ button { color: inherit; }
   .hero-facts dd { margin: 0; }
   .hero-visual { min-height: 430px; }
   .hero-visual::before { top: -14px; right: -12px; }
-  .hero-visual figcaption { right: 10px; bottom: -18px; left: 18px; min-width: 0; }
+  .hero-slide figcaption { right: 10px; bottom: -18px; left: 18px; min-width: 0; }
+  .hero-carousel-controls { top: 12px; left: 12px; }
   .section { padding: 82px 0; }
   .section-heading { margin-bottom: 38px; }
   .section-heading h2,

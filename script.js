@@ -100,6 +100,7 @@
   const menuToggle = document.querySelector('[data-menu-toggle]');
   const nav = document.querySelector('[data-nav]');
   const year = document.querySelector('[data-year]');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   if (year) year.textContent = String(new Date().getFullYear());
 
@@ -127,7 +128,7 @@
   }
 
   const revealItems = [...document.querySelectorAll('[data-reveal]')];
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if ('IntersectionObserver' in window && !prefersReducedMotion) {
     const revealObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -139,6 +140,117 @@
     revealItems.forEach((item) => revealObserver.observe(item));
   } else {
     revealItems.forEach((item) => item.classList.add('is-visible'));
+  }
+
+  const heroCarousel = document.querySelector('[data-hero-carousel]');
+  if (heroCarousel) {
+    const slides = [...heroCarousel.querySelectorAll('[data-hero-slide]')];
+    const dots = [...heroCarousel.querySelectorAll('[data-hero-dot]')];
+    const prev = heroCarousel.querySelector('[data-hero-prev]');
+    const next = heroCarousel.querySelector('[data-hero-next]');
+    const toggle = heroCarousel.querySelector('[data-hero-toggle]');
+    const status = heroCarousel.querySelector('[data-hero-status]');
+    let currentSlide = 0;
+    let autoplayTimer = null;
+    let touchStartX = null;
+    let userPaused = false;
+
+    if (prefersReducedMotion && toggle) toggle.hidden = true;
+
+    const showSlide = (index, announce = false) => {
+      currentSlide = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        const active = slideIndex === currentSlide;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+      });
+      dots.forEach((dot, dotIndex) => {
+        const active = dotIndex === currentSlide;
+        dot.classList.toggle('is-active', active);
+        dot.setAttribute('aria-current', String(active));
+      });
+      if (announce && status) {
+        status.textContent = `Proyecto ${slides[currentSlide].getAttribute('aria-label')}`;
+      }
+    };
+
+    const stopAutoplay = () => {
+      if (autoplayTimer) window.clearInterval(autoplayTimer);
+      autoplayTimer = null;
+    };
+
+    const startAutoplay = () => {
+      stopAutoplay();
+      if (
+        prefersReducedMotion ||
+        userPaused ||
+        document.hidden ||
+        slides.length < 2 ||
+        heroCarousel.matches(':hover') ||
+        heroCarousel.contains(document.activeElement)
+      ) return;
+      autoplayTimer = window.setInterval(() => showSlide(currentSlide + 1), 6500);
+    };
+
+    const selectSlide = (index) => {
+      showSlide(index, true);
+      startAutoplay();
+    };
+
+    prev?.addEventListener('click', () => selectSlide(currentSlide - 1));
+    next?.addEventListener('click', () => selectSlide(currentSlide + 1));
+    dots.forEach((dot, index) => dot.addEventListener('click', () => selectSlide(index)));
+    toggle?.addEventListener('click', () => {
+      userPaused = !userPaused;
+      toggle.textContent = userPaused ? '▶' : 'Ⅱ';
+      toggle.setAttribute('aria-label', userPaused ? 'Reanudar carrusel' : 'Pausar carrusel');
+      toggle.setAttribute('aria-pressed', String(userPaused));
+      if (userPaused) stopAutoplay();
+      else startAutoplay();
+    });
+
+    heroCarousel.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        selectSlide(currentSlide - 1);
+      }
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        selectSlide(currentSlide + 1);
+      }
+      if (event.key === 'Home') {
+        event.preventDefault();
+        selectSlide(0);
+      }
+      if (event.key === 'End') {
+        event.preventDefault();
+        selectSlide(slides.length - 1);
+      }
+    });
+
+    heroCarousel.addEventListener('pointerdown', (event) => {
+      if (event.pointerType === 'touch') touchStartX = event.clientX;
+    });
+    heroCarousel.addEventListener('pointerup', (event) => {
+      if (event.pointerType !== 'touch' || touchStartX === null) return;
+      const distance = event.clientX - touchStartX;
+      touchStartX = null;
+      if (Math.abs(distance) < 45) return;
+      selectSlide(currentSlide + (distance < 0 ? 1 : -1));
+    });
+
+    heroCarousel.addEventListener('mouseenter', stopAutoplay);
+    heroCarousel.addEventListener('mouseleave', startAutoplay);
+    heroCarousel.addEventListener('focusin', stopAutoplay);
+    heroCarousel.addEventListener('focusout', () => window.setTimeout(startAutoplay, 0));
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stopAutoplay();
+      else startAutoplay();
+    });
+
+    heroCarousel.classList.add('is-ready');
+    showSlide(0);
+    startAutoplay();
   }
 
   const dialog = document.querySelector('[data-project-dialog]');
