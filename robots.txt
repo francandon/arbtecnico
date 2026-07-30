@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://francandon.github.io/arbtecnico/sitemap.xml
