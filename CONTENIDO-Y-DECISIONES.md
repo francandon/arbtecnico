@@ -21,7 +21,7 @@ Describe su actividad sin atribuirle la autoría arquitectónica de proyectos qu
 ## Selección y portadas
 
 - **Principales:** Residencia Gómez Ulla, Colegio Casa de la Virgen, El Cuartón 55, Naves Dragados Offshore, Residencia San Roque y Villa Colo.
-- **Carrusel:** El Cuartón 55, Residencia Gómez Ulla, Villa Colo, Colegio Casa de la Virgen y El Cuartón 25, elegidos por su relevancia y por la calidad de la fotografía terminada.
+- **Carrusel:** El Cuartón 55, Residencia Gómez Ulla, Villa Colo, Colegio Casa de la Virgen y Residencia San Roque, elegidos por su relevancia.
 - **Portadas:** muestran la obra terminada siempre que exista esa fotografía. Las galerías incluyen el proceso de obra, porque es la parte principal del trabajo de Antonio.
 - **Pendiente:** fotografía final de la Residencia San Roque y de Calle El Naranjo, y una versión de mayor resolución de la vista aérea del Colegio Casa de la Virgen.
 
