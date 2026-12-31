@@ -12,7 +12,7 @@ Describe su actividad sin atribuirle la autoría arquitectónica de proyectos qu
 
 ## Estructura de la página
 
-1. **Presentación:** profesión, experiencia, contacto y carrusel con los once proyectos.
+1. **Presentación:** profesión, experiencia, contacto y carrusel con cinco proyectos destacados.
 2. **Servicios:** cuatro bloques comprensibles para un cliente no técnico y las tres fases de seguimiento (preparar, controlar y entregar).
 3. **Proyectos:** seis principales a la vista y el resto tras el botón «Ver los 11 proyectos».
 4. **Sobre Antonio:** evolución desde delineación y jefatura de obra hasta dirección de ejecución.
@@ -21,6 +21,7 @@ Describe su actividad sin atribuirle la autoría arquitectónica de proyectos qu
 ## Selección y portadas
 
 - **Principales:** Residencia Gómez Ulla, Colegio Casa de la Virgen, El Cuartón 55, Naves Dragados Offshore, Residencia San Roque y Villa Colo.
+- **Carrusel:** El Cuartón 55, Residencia Gómez Ulla, Villa Colo, Colegio Casa de la Virgen y El Cuartón 25, elegidos por su relevancia y por la calidad de la fotografía terminada.
 - **Portadas:** muestran la obra terminada siempre que exista esa fotografía. Las galerías incluyen el proceso de obra, porque es la parte principal del trabajo de Antonio.
 - **Pendiente:** fotografía final de la Residencia San Roque y de Calle El Naranjo, y una versión de mayor resolución de la vista aérea del Colegio Casa de la Virgen.
 
