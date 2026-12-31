@@ -12,14 +12,19 @@ Describe su actividad sin atribuirle la autoría arquitectónica de proyectos qu
 
 ## Estructura de la página
 
-1. **Presentación:** profesión, experiencia, ámbitos de trabajo y contacto.
-2. **Servicios:** cuatro bloques comprensibles para un cliente no técnico.
-3. **Proyectos seleccionados:** cinco casos con suficiente diversidad y respaldo fotográfico.
+1. **Presentación:** profesión, experiencia, contacto y carrusel con los once proyectos.
+2. **Servicios:** cuatro bloques comprensibles para un cliente no técnico y las tres fases de seguimiento (preparar, controlar y entregar).
+3. **Proyectos:** seis principales a la vista y el resto tras el botón «Ver los 11 proyectos».
 4. **Sobre Antonio:** evolución desde delineación y jefatura de obra hasta dirección de ejecución.
-5. **Forma de trabajo:** preparar, controlar y entregar.
-6. **Contacto:** WhatsApp, teléfono, email y ubicación.
+5. **Contacto:** WhatsApp, teléfono, email y ubicación.
 
-## Proyectos que aparecen en primera plana
+## Selección y portadas
+
+- **Principales:** Residencia Gómez Ulla, Colegio Casa de la Virgen, El Cuartón 55, Naves Dragados Offshore, Residencia San Roque y Villa Colo.
+- **Portadas:** muestran la obra terminada siempre que exista esa fotografía. Las galerías incluyen el proceso de obra, porque es la parte principal del trabajo de Antonio.
+- **Pendiente:** fotografía final de la Residencia San Roque y de Calle El Naranjo, y una versión de mayor resolución de la vista aérea del Colegio Casa de la Virgen.
+
+## Proyectos publicados
 
 ### 1. Colegio Casa de la Virgen
 
@@ -41,12 +46,38 @@ Documenta trabajos en interiores, carpinterías, espacios exteriores y acabados 
 
 Muestra una vivienda con grandes huecos y elementos metálicos, con trabajos en encuentros, fachadas y remates.
 
+### 6. Residencia Gómez Ulla
+
+Adecuación funcional de un edificio para personas mayores en La Línea de la Concepción, con imágenes de obra y del resultado.
+
+### 7. Villa Colo
+
+Vivienda unifamiliar aislada en Novo Sancti Petri, Chiclana, desde el forjado hasta los acabados.
+
+### 8. Camino del Almendral
+
+Vivienda entre medianeras en San Roque, con estructura, piscina, fachada de piedra y acabados.
+
+### 9. Naves Dragados Offshore
+
+Naves de almacén en Campamento, San Roque. Incorpora obra industrial a la selección.
+
+### 10. Residencia San Roque
+
+Centro de mayores y centro de día en San Roque, documentado desde la cimentación.
+
+### 11. Calle El Naranjo
+
+Vivienda unifamiliar aislada en Algeciras. La galería incluye una infografía identificada como tal.
+
+En los proyectos 6 a 11 no se indica la función concreta de Antonio, pendiente de confirmar. No se publican nombres de promotores particulares, direcciones completas ni planos.
+
 ## Material reservado para una ampliación futura
 
 - **Almenara:** buen proyecto residencial, pero se solapa visualmente con otras viviendas singulares.
 - **Los Tomates:** útil para una futura sección de reformas integrales e interiores.
 - **Pedro:** solo existe una fotografía, insuficiente para convertirlo en caso destacado.
-- **Otros trabajos mencionados en la trayectoria:** promociones de viviendas, Colegio Rebaño de María, centros y residencias para mayores o Villa Colo. Se pueden añadir cuando exista una selección de imágenes y datos verificables.
+- **Otros trabajos mencionados en la trayectoria:** promociones de viviendas o Colegio Rebaño de María. Se pueden añadir cuando exista una selección de imágenes y datos verificables.
 
 ## Servicios expresados para un cliente
 

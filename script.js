@@ -13,13 +13,131 @@
         ['Alcance', 'Aulas, cocina-comedor, salón de actos y pabellón']
       ],
       images: [
-        ['assets/images/casa-01.webp', 'assets/images/casa-01-thumb.webp', 'Edificio del Colegio Casa de la Virgen en fase avanzada de ejecución'],
         ['assets/images/casa-02.webp', 'assets/images/casa-02-thumb.webp', 'Vista aérea del complejo educativo terminado'],
         ['assets/images/casa-03.webp', 'assets/images/casa-03-thumb.webp', 'Acceso principal del Colegio Casa de la Virgen'],
+        ['assets/images/casa-01.webp', 'assets/images/casa-01-thumb.webp', 'Edificio del Colegio Casa de la Virgen en fase avanzada de ejecución'],
         ['assets/images/casa-04.webp', 'assets/images/casa-04-thumb.webp', 'Inicio de la ampliación con la cimentación ejecutada'],
         ['assets/images/casa-05.webp', 'assets/images/casa-05-thumb.webp', 'Estructura y cerramientos durante la ampliación'],
         ['assets/images/casa-06.webp', 'assets/images/casa-06-thumb.webp', 'Trabajos de fachada en el nuevo edificio educativo'],
         ['assets/images/casa-07.webp', 'assets/images/casa-07-thumb.webp', 'Cubierta durante la ejecución del Colegio Casa de la Virgen']
+      ]
+    },
+    gomezulla: {
+      type: 'Centro para mayores · La Línea de la Concepción',
+      title: 'Residencia Gómez Ulla',
+      description: 'Adecuación funcional de un edificio existente como residencia para personas mayores en La Línea de la Concepción. Las imágenes recogen los trabajos de estructura, la renovación de fachadas, el espacio común con lucernarios y las zonas exteriores.',
+      facts: [
+        ['Intervención', 'Adecuación funcional de edificio'],
+        ['Uso', 'Residencia para personas mayores'],
+        ['Ubicación', 'La Línea de la Concepción, Cádiz'],
+        ['Trabajos', 'Estructura, fachadas, interiores y exteriores']
+      ],
+      images: [
+        ['assets/images/gomezulla-01.webp', 'assets/images/gomezulla-01-thumb.webp', 'Fachada terminada de la Residencia Gómez Ulla y zona ajardinada'],
+        ['assets/images/gomezulla-02.webp', 'assets/images/gomezulla-02-thumb.webp', 'Fachada y cerramiento exterior de la residencia'],
+        ['assets/images/gomezulla-03.webp', 'assets/images/gomezulla-03-thumb.webp', 'Espacio común a doble altura con lucernarios'],
+        ['assets/images/gomezulla-04.webp', 'assets/images/gomezulla-04-thumb.webp', 'Escalera exterior con barandilla metálica'],
+        ['assets/images/gomezulla-05.webp', 'assets/images/gomezulla-05-thumb.webp', 'Fachadas con andamios durante los trabajos'],
+        ['assets/images/gomezulla-06.webp', 'assets/images/gomezulla-06-thumb.webp', 'Armado de una losa antes del hormigonado']
+      ]
+    },
+    villacolo: {
+      type: 'Vivienda unifamiliar · Chiclana de la Frontera',
+      title: 'Villa Colo',
+      description: 'Construcción de una vivienda unifamiliar aislada con piscina en Novo Sancti Petri, Chiclana de la Frontera. La secuencia muestra el forjado reticular, los cerramientos de fábrica y los acabados finales, con celosías, piedra y carpintería de madera.',
+      facts: [
+        ['Intervención', 'Obra nueva residencial'],
+        ['Tipología', 'Vivienda unifamiliar aislada'],
+        ['Ubicación', 'Novo Sancti Petri, Chiclana'],
+        ['Acabados', 'Celosías, piedra y madera']
+      ],
+      images: [
+        ['assets/images/villacolo-01.webp', 'assets/images/villacolo-01-thumb.webp', 'Fachada principal de Villa Colo con celosías y portón de madera'],
+        ['assets/images/villacolo-02.webp', 'assets/images/villacolo-02-thumb.webp', 'Celosía exterior y recorrido lateral de la vivienda'],
+        ['assets/images/villacolo-03.webp', 'assets/images/villacolo-03-thumb.webp', 'Patio de acceso con pavimento de piedra y celosías'],
+        ['assets/images/villacolo-04.webp', 'assets/images/villacolo-04-thumb.webp', 'Baño con lavabo de piedra y grifería mural'],
+        ['assets/images/villacolo-05.webp', 'assets/images/villacolo-05-thumb.webp', 'Baño con lavabos de piedra sobre encimera de madera'],
+        ['assets/images/villacolo-06.webp', 'assets/images/villacolo-06-thumb.webp', 'Armado del forjado reticular durante la ejecución'],
+        ['assets/images/villacolo-07.webp', 'assets/images/villacolo-07-thumb.webp', 'Cerramientos de fábrica de ladrillo antes del revestimiento']
+      ]
+    },
+    almendral: {
+      type: 'Vivienda unifamiliar · San Roque',
+      title: 'Camino del Almendral',
+      description: 'Construcción de una vivienda unifamiliar entre medianeras en San Roque. Las fotografías recorren la estructura y los cerramientos, la ejecución de la piscina y los acabados de fachada, con aplacado de piedra y barandillas metálicas caladas.',
+      facts: [
+        ['Intervención', 'Obra nueva residencial'],
+        ['Tipología', 'Vivienda entre medianeras'],
+        ['Ubicación', 'San Roque, Cádiz'],
+        ['Acabados', 'Piedra, celosías metálicas y piscina']
+      ],
+      images: [
+        ['assets/images/almendral-01.webp', 'assets/images/almendral-01-thumb.webp', 'Vivienda terminada en Camino del Almendral'],
+        ['assets/images/almendral-02.webp', 'assets/images/almendral-02-thumb.webp', 'Piscina terminada con vistas al paisaje'],
+        ['assets/images/almendral-03.webp', 'assets/images/almendral-03-thumb.webp', 'Detalle del revestimiento de piedra en fachada'],
+        ['assets/images/almendral-04.webp', 'assets/images/almendral-04-thumb.webp', 'Barandilla metálica calada de la terraza'],
+        ['assets/images/almendral-05.webp', 'assets/images/almendral-05-thumb.webp', 'Vestidor con mobiliario de madera a medida'],
+        ['assets/images/almendral-06.webp', 'assets/images/almendral-06-thumb.webp', 'Estructura y cerramientos durante la ejecución'],
+        ['assets/images/almendral-07.webp', 'assets/images/almendral-07-thumb.webp', 'Vaso de la piscina antes del revestimiento']
+      ]
+    },
+    dragados: {
+      type: 'Naves industriales · Campamento, San Roque',
+      title: 'Naves Dragados Offshore',
+      description: 'Construcción de naves de almacenamiento para Dragados Offshore en los terrenos de Campamento, San Roque. Las imágenes documentan el hormigonado de las losas, el montaje de la estructura metálica y los cerramientos de chapa.',
+      facts: [
+        ['Intervención', 'Obra nueva industrial'],
+        ['Uso', 'Almacenes'],
+        ['Ubicación', 'Campamento, San Roque'],
+        ['Trabajos', 'Cimentación, estructura metálica y cerramientos']
+      ],
+      images: [
+        ['assets/images/dragados-07.webp', 'assets/images/dragados-07-thumb.webp', 'Nave industrial terminada con puertas correderas'],
+        ['assets/images/dragados-01.webp', 'assets/images/dragados-01-thumb.webp', 'Interior de una nave con estructura metálica y lucernarios'],
+        ['assets/images/dragados-02.webp', 'assets/images/dragados-02-thumb.webp', 'Vista exterior de las naves terminadas'],
+        ['assets/images/dragados-03.webp', 'assets/images/dragados-03-thumb.webp', 'Accesos con puertas correderas de chapa'],
+        ['assets/images/dragados-04.webp', 'assets/images/dragados-04-thumb.webp', 'Hormigonado de la losa de cimentación'],
+        ['assets/images/dragados-05.webp', 'assets/images/dragados-05-thumb.webp', 'Montaje de la estructura metálica con grúa'],
+        ['assets/images/dragados-06.webp', 'assets/images/dragados-06-thumb.webp', 'Estructura metálica de una nave antes del cerramiento']
+      ]
+    },
+    sanroque: {
+      type: 'Centro de mayores · San Roque',
+      title: 'Residencia San Roque',
+      description: 'Construcción de un centro de mayores y centro de día en San Roque. La secuencia recoge la excavación y cimentación, los muros y forjados de hormigón, los cerramientos y los acabados de fachada.',
+      facts: [
+        ['Intervención', 'Obra nueva'],
+        ['Uso', 'Centro de mayores y centro de día'],
+        ['Ubicación', 'San Roque, Cádiz'],
+        ['Fases', 'De la cimentación a la fachada']
+      ],
+      images: [
+        ['assets/images/sanroque-02.webp', 'assets/images/sanroque-02-thumb.webp', 'Fachada en fase avanzada de ejecución'],
+        ['assets/images/residencia-san-roque.webp', 'assets/images/sanroque-01-thumb.webp', 'Residencia San Roque durante los trabajos de fachada'],
+        ['assets/images/sanroque-03.webp', 'assets/images/sanroque-03-thumb.webp', 'Excavación y armado de la cimentación'],
+        ['assets/images/sanroque-04.webp', 'assets/images/sanroque-04-thumb.webp', 'Muros y pilares de hormigón de la planta inferior'],
+        ['assets/images/sanroque-05.webp', 'assets/images/sanroque-05-thumb.webp', 'Apuntalamiento de un forjado'],
+        ['assets/images/sanroque-06.webp', 'assets/images/sanroque-06-thumb.webp', 'Cerramientos de ladrillo con andamios']
+      ]
+    },
+    naranjo: {
+      type: 'Vivienda unifamiliar · Algeciras',
+      title: 'Calle El Naranjo',
+      description: 'Construcción de una vivienda unifamiliar aislada en Algeciras. Las fotografías muestran la ejecución de forjados, estructura de hormigón, cerramientos de ladrillo y revestimiento exterior.',
+      note: 'Las fotografías documentan distintas fases de la obra. La última imagen es una infografía del proyecto, no una fotografía.',
+      facts: [
+        ['Intervención', 'Obra nueva residencial'],
+        ['Tipología', 'Vivienda unifamiliar aislada'],
+        ['Ubicación', 'Algeciras, Cádiz'],
+        ['Trabajos', 'Estructura, cerramientos y revestimientos']
+      ],
+      images: [
+        ['assets/images/naranjo-01.webp', 'assets/images/naranjo-01-thumb.webp', 'Vivienda durante los trabajos de revestimiento exterior'],
+        ['assets/images/naranjo-02.webp', 'assets/images/naranjo-02-thumb.webp', 'Estructura de hormigón de la vivienda'],
+        ['assets/images/naranjo-03.webp', 'assets/images/naranjo-03-thumb.webp', 'Ejecución del forjado con casetones'],
+        ['assets/images/naranjo-04.webp', 'assets/images/naranjo-04-thumb.webp', 'Cerramientos de fábrica de ladrillo'],
+        ['assets/images/naranjo-05.webp', 'assets/images/naranjo-05-thumb.webp', 'Fachada durante la aplicación del revestimiento'],
+        ['assets/images/naranjo-06.webp', 'assets/images/naranjo-06-thumb.webp', 'Infografía del proyecto de la vivienda terminada']
       ]
     },
     cuarton25: {
@@ -144,113 +262,116 @@
 
   const heroCarousel = document.querySelector('[data-hero-carousel]');
   if (heroCarousel) {
+    const find = (name) => heroCarousel.querySelector(`[data-hero-${name}]`);
     const slides = [...heroCarousel.querySelectorAll('[data-hero-slide]')];
     const dots = [...heroCarousel.querySelectorAll('[data-hero-dot]')];
-    const prev = heroCarousel.querySelector('[data-hero-prev]');
-    const next = heroCarousel.querySelector('[data-hero-next]');
-    const toggle = heroCarousel.querySelector('[data-hero-toggle]');
-    const status = heroCarousel.querySelector('[data-hero-status]');
+    const track = find('track');
+    const caption = find('caption');
+    const openButton = find('open');
+    const toggle = find('toggle');
     let currentSlide = 0;
-    let autoplayTimer = null;
+    let wantedSlide = 0; // ahead of currentSlide while an image is still loading
+    let request = 0;
     let touchStartX = null;
-    let userPaused = false;
 
-    if (prefersReducedMotion && toggle) toggle.hidden = true;
+    const wrap = (index) => (index + slides.length) % slides.length;
 
-    const showSlide = (index, announce = false) => {
-      currentSlide = (index + slides.length) % slides.length;
-      slides.forEach((slide, slideIndex) => {
-        const active = slideIndex === currentSlide;
-        slide.classList.toggle('is-active', active);
-        slide.setAttribute('aria-hidden', String(!active));
+    // Images after the first are requested only when they are about to be needed.
+    const loadSlide = (index) => {
+      const image = slides[wrap(index)].querySelector('img');
+      if (image.dataset.src) {
+        image.src = image.dataset.src;
+        delete image.dataset.src;
+      }
+      return image.decode().catch(() => {});
+    };
+
+    const showSlide = async (index, announce = false) => {
+      const target = wrap(index);
+      if (target === wantedSlide) return;
+      wantedSlide = target;
+      const thisRequest = ++request;
+      await loadSlide(target);
+      if (thisRequest !== request) return;
+
+      const previous = slides[currentSlide];
+      const slide = slides[target];
+      currentSlide = target;
+      slides.forEach((item) => {
+        item.classList.toggle('is-leaving', item === previous);
+        item.classList.toggle('is-active', item === slide);
+        item.setAttribute('aria-hidden', String(item !== slide));
       });
       dots.forEach((dot, dotIndex) => {
-        const active = dotIndex === currentSlide;
-        dot.classList.toggle('is-active', active);
-        dot.setAttribute('aria-current', String(active));
+        dot.classList.toggle('is-active', dotIndex === target);
+        dot.setAttribute('aria-current', String(dotIndex === target));
       });
-      if (announce && status) {
-        status.textContent = `Proyecto ${slides[currentSlide].getAttribute('aria-label')}`;
-      }
+
+      find('type').textContent = slide.dataset.type;
+      find('title').textContent = slide.dataset.title;
+      find('count').textContent = String(target + 1).padStart(2, '0');
+      openButton.dataset.project = slide.dataset.key;
+      caption.classList.remove('is-changing');
+      void caption.offsetWidth;
+      caption.classList.add('is-changing');
+      if (announce) find('status').textContent = `Proyecto ${slide.getAttribute('aria-label')}`;
+
+      loadSlide(target + 1);
     };
 
-    const stopAutoplay = () => {
-      if (autoplayTimer) window.clearInterval(autoplayTimer);
-      autoplayTimer = null;
-    };
+    const step = (offset) => showSlide(wantedSlide + offset, true);
 
-    const startAutoplay = () => {
-      stopAutoplay();
-      if (
-        prefersReducedMotion ||
-        userPaused ||
-        document.hidden ||
-        slides.length < 2 ||
-        heroCarousel.matches(':hover') ||
-        heroCarousel.contains(document.activeElement)
-      ) return;
-      autoplayTimer = window.setInterval(() => showSlide(currentSlide + 1), 6500);
-    };
+    find('prev').addEventListener('click', () => step(-1));
+    find('next').addEventListener('click', () => step(1));
+    dots.forEach((dot, index) => dot.addEventListener('click', () => showSlide(index, true)));
 
-    const selectSlide = (index) => {
-      showSlide(index, true);
-      startAutoplay();
-    };
+    toggle.addEventListener('click', () => {
+      const paused = heroCarousel.classList.toggle('is-paused');
+      toggle.setAttribute('aria-label', paused ? 'Reanudar carrusel' : 'Pausar carrusel');
+    });
 
-    prev?.addEventListener('click', () => selectSlide(currentSlide - 1));
-    next?.addEventListener('click', () => selectSlide(currentSlide + 1));
-    dots.forEach((dot, index) => dot.addEventListener('click', () => selectSlide(index)));
-    toggle?.addEventListener('click', () => {
-      userPaused = !userPaused;
-      toggle.textContent = userPaused ? '▶' : 'Ⅱ';
-      toggle.setAttribute('aria-label', userPaused ? 'Reanudar carrusel' : 'Pausar carrusel');
-      toggle.setAttribute('aria-pressed', String(userPaused));
-      if (userPaused) stopAutoplay();
-      else startAutoplay();
+    heroCarousel.addEventListener('animationend', (event) => {
+      if (event.animationName === 'hero-progress') showSlide(currentSlide + 1);
     });
 
     heroCarousel.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowLeft') {
-        event.preventDefault();
-        selectSlide(currentSlide - 1);
-      }
-      if (event.key === 'ArrowRight') {
-        event.preventDefault();
-        selectSlide(currentSlide + 1);
-      }
-      if (event.key === 'Home') {
-        event.preventDefault();
-        selectSlide(0);
-      }
-      if (event.key === 'End') {
-        event.preventDefault();
-        selectSlide(slides.length - 1);
-      }
+      const targets = { ArrowLeft: wantedSlide - 1, ArrowRight: wantedSlide + 1, Home: 0, End: slides.length - 1 };
+      if (!(event.key in targets)) return;
+      event.preventDefault();
+      showSlide(targets[event.key], true);
     });
 
-    heroCarousel.addEventListener('pointerdown', (event) => {
+    track.addEventListener('pointerdown', (event) => {
       if (event.pointerType === 'touch') touchStartX = event.clientX;
     });
-    heroCarousel.addEventListener('pointerup', (event) => {
-      if (event.pointerType !== 'touch' || touchStartX === null) return;
+    track.addEventListener('pointercancel', () => { touchStartX = null; });
+    track.addEventListener('pointerup', (event) => {
+      if (touchStartX === null) return;
       const distance = event.clientX - touchStartX;
       touchStartX = null;
-      if (Math.abs(distance) < 45) return;
-      selectSlide(currentSlide + (distance < 0 ? 1 : -1));
-    });
-
-    heroCarousel.addEventListener('mouseenter', stopAutoplay);
-    heroCarousel.addEventListener('mouseleave', startAutoplay);
-    heroCarousel.addEventListener('focusin', stopAutoplay);
-    heroCarousel.addEventListener('focusout', () => window.setTimeout(startAutoplay, 0));
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) stopAutoplay();
-      else startAutoplay();
+      if (Math.abs(distance) >= 45) step(distance < 0 ? 1 : -1);
     });
 
     heroCarousel.classList.add('is-ready');
-    showSlide(0);
-    startAutoplay();
+    if (prefersReducedMotion) toggle.hidden = true;
+    else heroCarousel.classList.add('is-playing');
+    loadSlide(1);
+  }
+
+  // Without JavaScript every project stays visible; with it, the grid starts with the main ones.
+  const projectGrid = document.querySelector('[data-project-grid]');
+  const moreButton = document.querySelector('[data-project-more]');
+  if (projectGrid && moreButton) {
+    const openLabel = moreButton.textContent;
+    projectGrid.classList.add('is-collapsed');
+    moreButton.hidden = false;
+    moreButton.addEventListener('click', () => {
+      const collapsed = projectGrid.classList.toggle('is-collapsed');
+      moreButton.setAttribute('aria-expanded', String(!collapsed));
+      moreButton.textContent = collapsed ? openLabel : 'Ver menos';
+      if (collapsed) moreButton.scrollIntoView({ block: 'center' });
+      else projectGrid.querySelector('.project-card-extra .project-open').focus({ preventScroll: true });
+    });
   }
 
   const dialog = document.querySelector('[data-project-dialog]');
@@ -264,6 +385,8 @@
   const title = dialog.querySelector('[data-dialog-title]');
   const description = dialog.querySelector('[data-dialog-description]');
   const facts = dialog.querySelector('[data-dialog-facts]');
+  const note = dialog.querySelector('[data-dialog-note]');
+  const defaultNote = note.textContent;
   const prevButton = dialog.querySelector('[data-gallery-prev]');
   const nextButton = dialog.querySelector('[data-gallery-next]');
   const contactLink = dialog.querySelector('[data-dialog-contact]');
@@ -296,6 +419,7 @@
     type.textContent = data.type;
     title.textContent = data.title;
     description.textContent = data.description;
+    note.textContent = data.note || defaultNote;
 
     facts.replaceChildren();
     data.facts.forEach(([term, value]) => {
