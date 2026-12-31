@@ -94,6 +94,7 @@ button { color: inherit; }
 .brand img {
   width: 52px;
   height: 52px;
+  padding: 0 4.6px;
   object-fit: contain;
 }
 .brand-copy {
@@ -626,7 +627,7 @@ body.dialog-open .hero-segment span::after { animation-play-state: paused !impor
   align-items: center;
   gap: 30px;
 }
-.brand-footer img { width: 44px; height: 44px; }
+.brand-footer img { width: 44px; height: 44px; padding: 0 3.9px; }
 .brand-footer .brand-copy strong { font-size: 1rem; }
 .brand-footer .brand-copy span { font-size: .72rem; }
 .footer-grid p { margin: 0; color: var(--muted); font-size: .75rem; }
@@ -805,7 +806,7 @@ body.dialog-open .hero-segment span::after { animation-play-state: paused !impor
 @media (max-width: 620px) {
   html { scroll-padding-bottom: 70px; }
   body { padding-bottom: 58px; }
-  .brand img { width: 46px; height: 46px; }
+  .brand img { width: 46px; height: 46px; padding: 0 4px; }
   .brand-copy strong { font-size: 1.05rem; }
   .brand-copy span { font-size: .72rem; }
   .hero { padding-bottom: 72px; }

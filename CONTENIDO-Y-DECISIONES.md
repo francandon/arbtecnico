@@ -25,6 +25,10 @@ Describe su actividad sin atribuirle la autoría arquitectónica de proyectos qu
 - **Portadas:** muestran la obra terminada siempre que exista esa fotografía. Las galerías incluyen el proceso de obra, porque es la parte principal del trabajo de Antonio.
 - **Pendiente:** fotografía final de la Residencia San Roque y de Calle El Naranjo, y una versión de mayor resolución de la vista aérea del Colegio Casa de la Virgen.
 
+## Logotipo
+
+La cabecera y el pie usan el símbolo vectorial `assets/logo/arb-simbolo-melocoton.svg`. La carpeta `assets/logo/` contiene también las versiones en azul, en blanco y con texto, reconstruidas a partir de los originales del diseñador (`271_ARB_logo_LH`, 2022).
+
 ## Proyectos publicados
 
 ### 1. Colegio Casa de la Virgen
