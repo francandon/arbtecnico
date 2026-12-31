@@ -464,6 +464,7 @@
     } else {
       dialog.setAttribute('open', '');
     }
+    [dialog, dialog.querySelector('.dialog-content')].forEach((area) => { area.scrollTop = 0; });
     closeButton.focus();
   };
 
